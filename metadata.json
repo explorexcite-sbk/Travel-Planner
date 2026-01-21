@@ -1,0 +1,7 @@
+{
+  "name": "Travel Planner: Cinematic Timeline Architect",
+  "description": "Professional-grade pre-production studio for travel content creators. High-precision scheduling, transport profiling, and meal-integrated logistics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

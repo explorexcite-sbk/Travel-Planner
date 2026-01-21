@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner - Cinematic Production Planner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-bg: #fdf8f4;
+            --brand-charcoal: #3d4444;
+            --brand-teal: #99d5ca;
+            --brand-yellow: #f7e79c;
+            --brand-pink: #f9e2e2;
+        }
+        
+        .dark {
+            --brand-bg: #0a0c0c;
+            --brand-charcoal: #e2e8f0;
+            --brand-teal: #99d5ca;
+            --brand-yellow: #f7e79c;
+            --brand-pink: #1e1b1b;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--brand-bg);
+            color: var(--brand-charcoal);
+            transition: background-color 0.3s ease, color 0.3s ease;
+            overflow-x: hidden;
+        }
+        
+        .font-space {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .font-script {
+            font-family: 'Caveat', cursive;
+        }
+        
+        ::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #99d5ca;
+            border-radius: 10px;
+        }
+
+        * {
+            transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<script>
+    tailwind.config = {
+        darkMode: 'class',
+        theme: {
+            extend: {
+                colors: {
+                    brand: {
+                        bg: 'var(--brand-bg)',
+                        charcoal: 'var(--brand-charcoal)',
+                        teal: 'var(--brand-teal)',
+                        yellow: 'var(--brand-yellow)',
+                        pink: 'var(--brand-pink)'
+                    }
+                },
+                animation: {
+                    'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                }
+            }
+        }
+    }
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
